@@ -21,6 +21,25 @@ But be careful. Mrs. Pruitt remembers everything you say.
 
 6. Survive all six rounds to escape detention!
 
+## Mrs Pruitt’s way of marking
+
+Mrs Pruitt’s way of marking is carried out by the games JavaScript only. It involves keyword and pattern recognition.
+
+specific words and phrases and the round’s off‑limits subject have particular impact. If there isn’t a category, then the game checks whether the response is a greeting, nonsense or too short or too long. After that, it applies a score.
+
+Within a range, scores are assigned at random to each category. Then, rule based rules are applied to adjust these scores for specifics, good manners, round‑specific elements, revisiting subjects and conflicting information. High‑scoring category pairings are also recognised.
+
+Responses are chosen from a set list. Some responses are also generated randomly. When appropriate, there is a 35 % probability that a reference will be made to one’s excuse in the same category.
+for example: 
+
+- “My dog chewed it” matches **pets**.
+- “The printer jammed” matches **technology**.
+- “I had the flu” matches **sickness**.
+- “I had soccer practice” matches **sports**.
+- “A storm knocked out the power” matches **weather**.
+- “I felt overwhelmed” matches **stress**.
+
+
 ## Features
 
 - Six rounds of gameplay.
